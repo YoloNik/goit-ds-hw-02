@@ -1,0 +1,11 @@
+{
+    "sqltools.useNodeRuntime": true,
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "database": "${workspaceFolder:goit-ds-hw-02}/DB/task_manager.db",
+            "name": "goit-ds-hw-02"
+        }
+    ]
+}
